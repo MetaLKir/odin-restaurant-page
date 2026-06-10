@@ -1,3 +1,4 @@
-const message = "Welcome to Mouse's kitchen >O.O<"
-console.log(message);
-alert(message);
+import { loadHomePage } from "./home-page.js";
+
+const contentHolder = document.querySelector("#content");
+loadHomePage(contentHolder);
