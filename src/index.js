@@ -1,4 +1,4 @@
-import { loadHomePage } from "./home-page.js";
+import { loadHomePage, loadAboutPage, loadMenuPage } from "./re-export.js";
 
 
 //===== DOM elements =====//
@@ -14,6 +14,8 @@ for(const button in buttons) {
     buttons[button].addEventListener("click", clearContentHolder);
 }
 buttons.home.addEventListener("click", () => loadHomePage(contentHolder));
+buttons.about.addEventListener("click", () => loadAboutPage(contentHolder));
+buttons.menu.addEventListener("click", () => loadMenuPage(contentHolder));
 
 //===== funcitons =====//
 function clearContentHolder() {
