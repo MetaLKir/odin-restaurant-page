@@ -36,14 +36,14 @@ function loadHomePage(contentElement) {
 
 function createHeader() {
     const header = document.createElement("h1");
-    header.textContent = "Mouse's kitchen";
+    header.textContent = "The Great Awawa";
     return header;
 }
 
 function createDescription() {
     const description = document.createElement("p");
     description.id = "home-description";
-    description.textContent = "The best dishes from traditional mice kitchen. Dive into the magnificent atmosphere of a cozy mouse burrow and enjoy all kinds of grains, cheese and crumbs!";
+    description.textContent = "The best dishes from traditional mice kitchen. Dive into the magnificent atmosphere of a cozy mouse tawern and enjoy all kinds of grains, cheese, crumbs and honey!";
     return description;
 }
 
