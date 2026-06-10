@@ -1,4 +1,6 @@
 import { loadHomePage, loadAboutPage, loadMenuPage } from "./re-export.js";
+import "./styles.css";
+import '/node_modules/modern-normalize/modern-normalize.css';
 
 
 //===== DOM elements =====//

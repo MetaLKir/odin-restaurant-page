@@ -24,5 +24,8 @@
     "webpack": "^5.107.2",
     "webpack-cli": "^7.0.3",
     "webpack-dev-server": "^5.2.4"
+  },
+  "dependencies": {
+    "modern-normalize": "^3.0.1"
   }
 }
