@@ -1,0 +1,24 @@
+{
+  "name": "restaurant-page",
+  "version": "1.0.0",
+  "description": "The project made during The Odin Project course, aiming practice with Webpack:  https://www.theodinproject.com/lessons/node-path-javascript-restaurant-page",
+  "homepage": "https://github.com/MetaLKir/odin-restaurant-page#readme",
+  "bugs": {
+    "url": "https://github.com/MetaLKir/odin-restaurant-page/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MetaLKir/odin-restaurant-page.git"
+  },
+  "license": "ISC",
+  "author": "MetaL_Kir",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "webpack": "^5.107.2",
+    "webpack-cli": "^7.0.3"
+  }
+}
