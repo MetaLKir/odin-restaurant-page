@@ -25,6 +25,10 @@ const employees = [
 ]
 
 function loadAboutPage(contentElement) {
+    const header = document.createElement("h1");
+    header.textContent = "About us";
+    contentElement.appendChild(header);
+
     const employeeCards = employees.map(employee => buildEmployeeCard(employee));
     employeeCards.forEach(card => contentElement.appendChild(card));
 }
