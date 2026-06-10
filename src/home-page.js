@@ -66,7 +66,7 @@ function createWorkHours() {
 
 function createContacts() {
     const contacts = document.createElement("address");
-    contacts.textContent = "Mousville, Awawa st. 7";
+    contacts.textContent = "Mousville, Awawa alley 7";
     return contacts;
 }
 
