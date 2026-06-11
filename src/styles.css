@@ -5,6 +5,9 @@
 
 body {
     line-height: 1.5em;
+    font-family: Roboto, Helvetica, Arial, sans-serif, system-ui, "Segoe UI", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    --button-color: gold;
+    --button-color-active: yellow;
 }
 
 .centered {
@@ -29,4 +32,28 @@ p {
 
 #content {
     max-width: 700px;
+}
+
+header nav button {
+    min-width: 150px;
+    font-size: 1.3rem;
+    padding: 0.5rem;
+    border: 2px solid black;
+    border-radius: 10px;
+    outline: none;
+    appearance: none;
+}
+
+button:hover {
+    background-color: var(--button-color);
+}
+
+button:active {
+    background-color: var(--button-color-active);
+}
+
+nav {
+    margin: 1rem;
+    display: flex;
+    gap: 1rem;
 }
