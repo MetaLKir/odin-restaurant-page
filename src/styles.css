@@ -1,29 +1,21 @@
 @font-face {
-    font-family: 'Cabin Sketch';
-    src: url('/src/fonts/CabinSketch-Regular.woff2') format('woff2');
+    font-family: 'Caveat Brush';
+    src: url('/src/fonts/CaveatBrush-Regular.woff2') format('woff2');
     font-weight: normal;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Cabin Sketch';
-    src: url('/src/fonts/CabinSketch-Bold.woff2') format('woff2');
-    font-weight: bold;
     font-style: normal;
     font-display: swap;
 }
 
 :root {
     scrollbar-gutter: stable;
-    font-size: 16px;
-    --button-color: gold;
-    --button-color-active: yellow;
+    font-size: 18px;
+    --button-color: pink;
+    --button-color-active: rgb(255, 121, 143);
 }
 
 body {
     line-height: 1.5em;
-    font-family: "Cabin Sketch", Roboto, Helvetica, Arial, sans-serif, system-ui, "Segoe UI", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-family: "Caveat Brush", Roboto, Helvetica, Arial, sans-serif, system-ui, "Segoe UI", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
     background-color: #FFC92B; /* A crook to fill scrollbar-gutter because the background image doesn't want to*/
     background-image: url("/src/images/cheese-background.jpg");
     background-repeat: repeat;
@@ -61,10 +53,11 @@ header nav button {
     border-radius: 10px;
     outline: none;
     appearance: none;
+    background-color: var(--button-color);
 }
 
 button:hover {
-    background-color: var(--button-color);
+    box-shadow: 5px 5px 2px black;
 }
 
 button:active {
