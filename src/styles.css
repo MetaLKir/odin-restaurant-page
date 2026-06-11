@@ -1,3 +1,7 @@
+:root {
+    scrollbar-gutter: stable;
+}
+
 body {
     display: grid;
     place-items: center;
