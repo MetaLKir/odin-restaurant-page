@@ -1,3 +1,5 @@
+import "/src/page-styles/menu.css";
+
 class Dish {
     #name;
     #description;
@@ -33,16 +35,30 @@ const dishes = [
 ]
 
 function loadMenuPage(contentElement) {
-    const header = document.createElement("h1");
-    header.textContent = "Menu";
+    const menuContainer = createMenuContainer();
+    const header = createHeader();
     contentElement.appendChild(header);
 
     const cards = dishes.map(dish => buildDishCard(dish));
-    cards.forEach(card => contentElement.appendChild(card));
+    cards.forEach(card => menuContainer.appendChild(card));
+
+    contentElement.appendChild(menuContainer);
+}
+
+function createHeader() {
+    const header = document.createElement("h1");
+    header.textContent = "Menu";
+    return header;
+}
+
+function createMenuContainer() {
+    const menuContainer = document.createElement("div");
+    menuContainer.id = "menu-list";
+    return menuContainer;
 }
 
 function buildDishCard(dish) {
-    const card = document.createElement("div");
+    const card = document.createElement("article");
     card.classList.add("dish");
 
     const name = document.createElement("h3");

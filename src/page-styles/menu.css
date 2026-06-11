@@ -1,0 +1,23 @@
+.dish {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 1rem;
+    width: 300px;
+    align-items: center;
+    gap: 1rem;
+    background-color: pink;
+}
+
+#menu-list {
+    display: grid;
+    grid-template: repeat(2, 1fr) / repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.price {
+    align-self: end;
+    margin-top: auto;
+}
