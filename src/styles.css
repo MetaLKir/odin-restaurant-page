@@ -17,13 +17,16 @@
 :root {
     scrollbar-gutter: stable;
     font-size: 16px;
+    --button-color: gold;
+    --button-color-active: yellow;
 }
 
 body {
     line-height: 1.5em;
     font-family: "Cabin Sketch", Roboto, Helvetica, Arial, sans-serif, system-ui, "Segoe UI", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
-    --button-color: gold;
-    --button-color-active: yellow;
+    background-color: #FFC92B; /* A crook to fill scrollbar-gutter because the background image doesn't want to*/
+    background-image: url("/src/images/cheese-background.jpg");
+    background-repeat: repeat;
 }
 
 .centered {
