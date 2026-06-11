@@ -1,3 +1,5 @@
+import "/src/page-styles/home.css";
+
 class WorkDay {
     day;
     start;
