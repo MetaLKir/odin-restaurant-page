@@ -52,6 +52,7 @@ function createDescription() {
 function createWorkHours() {
     const container = document.createElement("div");
     container.id = "schedule";
+    container.classList.add("centered");
     const header = document.createElement("h2");
     header.textContent = "Hours";
     const list = document.createElement("ul");
