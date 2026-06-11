@@ -22,3 +22,13 @@ address {
 #home-description {
     margin: 1rem 0;
 }
+
+#mouse {
+    max-width: 300px;
+}
+
+.schedule-wrapper {
+    display: flex;
+    gap: 2rem;
+    margin-right: 2rem;
+}

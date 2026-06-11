@@ -1,4 +1,5 @@
 import "/src/page-styles/home.css";
+import mouseImg from "/src/images/mouse.svg";
 
 class WorkDay {
     day;
@@ -30,7 +31,7 @@ function loadHomePage(contentElement) {
     const homePageElements = [
         createHeader(),
         createDescription(),
-        createWorkHours(),
+        createSchedule(),
         createContacts(),
     ]
     homePageElements.forEach(element => contentElement.appendChild(element));
@@ -40,6 +41,23 @@ function createHeader() {
     const header = document.createElement("h1");
     header.textContent = "The Great Awawa";
     return header;
+}
+
+function createSchedule() {
+    const schedule = document.createElement("div");
+    schedule.classList.add("schedule-wrapper");
+    const img = createImage();
+    const workHours = createWorkHours();
+    schedule.appendChild(img);
+    schedule.appendChild(workHours);
+    return schedule;
+}
+
+function createImage() {
+    const img = document.createElement("img");
+    img.src = mouseImg;
+    img.id = "mouse";
+    return img;
 }
 
 function createDescription() {
