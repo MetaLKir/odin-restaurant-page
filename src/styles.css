@@ -1,3 +1,19 @@
+@font-face {
+    font-family: 'Cabin Sketch';
+    src: url('/src/fonts/CabinSketch-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cabin Sketch';
+    src: url('/src/fonts/CabinSketch-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     scrollbar-gutter: stable;
     font-size: 16px;
@@ -5,7 +21,7 @@
 
 body {
     line-height: 1.5em;
-    font-family: Roboto, Helvetica, Arial, sans-serif, system-ui, "Segoe UI", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-family: "Cabin Sketch", Roboto, Helvetica, Arial, sans-serif, system-ui, "Segoe UI", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
     --button-color: gold;
     --button-color-active: yellow;
 }
