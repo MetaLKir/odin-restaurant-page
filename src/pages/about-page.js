@@ -1,3 +1,5 @@
+import "/src/page-styles/about.css";
+
 class Employee {
     #role;
     #name;
